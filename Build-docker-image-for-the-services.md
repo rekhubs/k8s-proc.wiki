@@ -1,4 +1,4 @@
-*page label: [green ☘](Page-labels-and-category#%EF%B8%8F-green-sdfasf)* 
+*page label: [green](Page-labels-and-category)* ☘
 
 It is fairly easy to build docker images for Spring Boot apps following the guide:\
 https://spring.io/guides/topicals/spring-boot-docker/
