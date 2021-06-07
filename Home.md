@@ -1,4 +1,4 @@
-*page label: [green](Page-labels-and-category)*  ☘
+*page label:* [*green* ☘](Page-labels-and-category)
 
 Some notes and records for POC: port and run existing Spring Cloud microservices on Kubernetes.
 
