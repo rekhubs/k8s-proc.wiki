@@ -32,7 +32,7 @@ https://microk8s.io/docs/addons
 
 Check functions enabled if issue related to topics:
 
-![image](uploads/b669c2a91fd57b7424c704cb520307d7/image.png)
+![image](https://user-images.githubusercontent.com/5567035/121288085-e9088a00-c936-11eb-93da-a710abe9e540.png)
 
 
 #### configs 
@@ -41,7 +41,7 @@ https://microk8s.io/docs/install-proxy
 
 #### hello world, deploy an app
 https://kubernetes.io/docs/tutorials/kubernetes-basics/ \
-![image](uploads/5b4067312c5f2fbdbdc33d08b35fa52b/image.png)
+![image](https://user-images.githubusercontent.com/5567035/121288242-29680800-c937-11eb-97d2-a92456dd07ad.png)
 
 
 #### after dashboard running
@@ -51,5 +51,8 @@ http://172.17.100.177:8001/api/v1/namespaces/kubernetes-dashboard/services/https
 http://127.0.0.1:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
 
 On xfce4 \
-![image](uploads/c12baa066562d4ee356f5cd905989579/image.png)
+![image](https://user-images.githubusercontent.com/5567035/121288391-66cc9580-c937-11eb-91fa-7151a787df91.png)
+
+On default desktop \
+![image](https://user-images.githubusercontent.com/5567035/121288555-ad21f480-c937-11eb-9b0d-e344df328b74.png)
 
