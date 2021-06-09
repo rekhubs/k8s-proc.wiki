@@ -11,7 +11,7 @@ Some notes and records for POC: port and run existing Spring Cloud microservices
 * [CI/CD](CICD)
 * [Image/registry](Image,-Registry)
 * [Microservices on k8s ref](Microservices-on-k8s-ref)
-* Microservices - MPI Waharoa
+* Microservices hands-on
 * Network
 * Resource allocation
 * Authentication with AD
