@@ -1,3 +1,5 @@
+*page label:* [*purple* 👾](Page-labels-and-category)
+
 -- CI/CD
 
 Options
