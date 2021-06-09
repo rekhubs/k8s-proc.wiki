@@ -52,7 +52,3 @@ http://127.0.0.1:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 
 On xfce4 \
 ![image](https://user-images.githubusercontent.com/5567035/121288391-66cc9580-c937-11eb-91fa-7151a787df91.png)
-
-On default desktop \
-![image](https://user-images.githubusercontent.com/5567035/121288555-ad21f480-c937-11eb-9b0d-e344df328b74.png)
-
