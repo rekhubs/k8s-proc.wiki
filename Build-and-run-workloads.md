@@ -1,3 +1,5 @@
+*page label:* [*orange* 🍊](Page-labels-and-category)
+
 **workloads - apps / pods / deployments / services**
 
 
