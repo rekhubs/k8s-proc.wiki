@@ -1,0 +1,55 @@
+*page label:* [*purple* 👾](Page-labels-and-category)
+
+### MicroK8s
+https://microk8s.io/docs
+
+#### Installation
+Snap --> MicroK8s \
+https://microk8s.io/docs \
+https://snapcraft.io/docs/installing-snap-on-ubuntu
+
+* Snap proxy
+
+A system option was added in snap 2.28 to specify the proxy server.
+~~~
+$ sudo snap set system proxy.http="http://<proxy_addr>:<proxy_port>"
+$ sudo snap set system proxy.https="http://<proxy_addr>:<proxy_port>"
+~~~
+answered May 25 '19 at 3:07 Beta Kuang \
+From <https://askubuntu.com/questions/764610/how-to-install-snap-packages-behind-web-proxy-on-ubuntu-16-04> 
+
+* Trust snap sites CA certs
+
+Installing a CA
+Copy your certificate in PEM format (the format that has ----BEGIN CERTIFICATE---- in it) into /usr/local/share/ca-certificates and name it with a .crt file extension.
+Then run sudo update-ca-certificates.
+Caveats: This installation only affects products that use this certificate store. Some products may use other certificate stores; if you use those products, you'll need to add this CA certificate to those other certificate stores, too. (Firefox Instructions, Chrome Instructions, Java Instructions)
+
+From <https://superuser.com/questions/437330/how-do-you-add-a-certificate-authority-ca-to-ubuntu> 
+
+#### add ons 
+https://microk8s.io/docs/addons
+
+Check functions enabled if issue related to topics:
+
+![image](uploads/b669c2a91fd57b7424c704cb520307d7/image.png)
+
+
+#### configs 
+Setup proxy
+https://microk8s.io/docs/install-proxy
+
+#### hello world, deploy an app
+https://kubernetes.io/docs/tutorials/kubernetes-basics/ \
+![image](uploads/5b4067312c5f2fbdbdc33d08b35fa52b/image.png)
+
+
+#### after dashboard running
+*dashboard see page TODO*
+
+http://172.17.100.177:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/ \
+http://127.0.0.1:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kubernetes-dashboard:/proxy/
+
+On xfce4 \
+![image](uploads/c12baa066562d4ee356f5cd905989579/image.png)
+
