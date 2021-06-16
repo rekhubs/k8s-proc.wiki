@@ -1,3 +1,4 @@
+*page label:* [*orange* 🍊](Page-labels-and-category)
 
 - [0. Workloads & todo](#0-workloads-todo)
   - [todo](#todo)
