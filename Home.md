@@ -15,7 +15,7 @@ Some notes and records for POC: port and run existing Spring Cloud microservices
 * Network
 * Resource allocation
 * Authentication with AD
-* k8s java client
+* [k8s java client](k8s-java-client)
 
 ### Overview
 TODO
