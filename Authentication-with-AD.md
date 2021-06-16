@@ -1,3 +1,4 @@
+*page label:* [*green* ☘](Page-labels-and-category)
 
 Integrate Azure Active Directory with Azure Kubernetes Service using the Azure CLI (legacy) \
 https://docs.microsoft.com/en-us/azure/aks/azure-ad-integration-cli
