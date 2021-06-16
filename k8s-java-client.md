@@ -1,3 +1,5 @@
+*page label:* [*green* ☘](Page-labels-and-category)
+
 Clients overview \
 https://kubernetes.io/docs/reference/using-api/client-libraries/ \
 3rd party content\
