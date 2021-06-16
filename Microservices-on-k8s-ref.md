@@ -1,4 +1,4 @@
-*page label:* [*orange* 🍊](Page-labels-and-category)
+*page label:* [*green* ☘](Page-labels-and-category)
 
 ### Microservices on k8s ref
 
