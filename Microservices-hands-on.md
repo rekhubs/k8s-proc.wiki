@@ -36,16 +36,17 @@
 
 
 #### 3. OAuth2 authentication with my ADFS server 
-  
+*UI not suitable for upload*
 
 
 #### 4. Business services 
 ##### 4.1 my-ui-service
-  
+![image](https://user-images.githubusercontent.com/5567035/122149253-e3b7bc00-ceaf-11eb-8478-c3325b5feb0e.png)
 
 ##### 4.2 diagnostic-image-service 
 - Working with remote DB 
 - Working with remote Elasticsearch
 - Angular 11 frontend built and running
 
+![image](https://user-images.githubusercontent.com/5567035/122149809-c9321280-ceb0-11eb-8312-06046294a836.png)
   
