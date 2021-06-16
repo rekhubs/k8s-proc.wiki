@@ -9,8 +9,10 @@
 *quick quote*
 ```markdown
 *page label:* [*green* ☘](Page-labels-and-category)
-
+```
+```markdown
 *page label:* [*orange* 🍊](Page-labels-and-category)
-
+```
+```markdown
 *page label:* [*purple* 👾](Page-labels-and-category)
 ```
