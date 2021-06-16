@@ -3,3 +3,14 @@
 🍊 **Orange** : content verified, mostly need a bit tidy-up
 
 👾 **Purple** : notes, drafts, to be organized. might find some valuables
+
+  \
+  \
+*quick quote*
+```markdown
+*page label:* [*green* ☘](Page-labels-and-category)
+
+*page label:* [*orange* 🍊](Page-labels-and-category)
+
+*page label:* [*purple* 👾](Page-labels-and-category)
+```
