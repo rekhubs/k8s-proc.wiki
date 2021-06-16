@@ -32,7 +32,7 @@
 
 
 #### 2. Edge/Zuul
-  
+![image](https://user-images.githubusercontent.com/5567035/122146468-3642a980-ceab-11eb-9656-0592692f73d8.png)
 
 
 #### 3. OAuth2 authentication with my ADFS server 
