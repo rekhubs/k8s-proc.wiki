@@ -169,6 +169,7 @@ Configs and logs
 ![image](https://user-images.githubusercontent.com/5567035/127083588-ab2362ab-7f7c-45d5-9b10-01dcfc9fe4ed.png)
 
 ----------------- use NodePort type service instead of port-forwarding
+
 https://kubernetes.io/docs/concepts/services-networking/service/#nodeport
 
 • NodePort: Exposes the Service on each Node's IP at a static port (the NodePort). A ClusterIP Service, to which the NodePort Service routes, is automatically created. You'll be able to contact the NodePort Service, from outside the cluster, by requesting <NodeIP>:<NodePort>.
