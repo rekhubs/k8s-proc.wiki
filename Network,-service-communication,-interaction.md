@@ -24,10 +24,8 @@ Enable DNS on microk8s!!!!!
 
 
 
-After redeploy services, can curl service:port from inside a pod to another:
-
-
-
+After redeploy services, can curl service:port from inside a pod to another: \
+![image](https://user-images.githubusercontent.com/5567035/127084281-dbc40fd1-1088-497e-a84d-a518a9c48e04.png)
 
 If no dns config in edge deployment / pod yaml, resolv:
 
@@ -59,12 +57,12 @@ Setting dnsPolicy: "ClusterFirst" and with extra configs, works!
 -------- deploy discovery as statefulSet, while others service (edge, edx-trans)
 https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/
 
-Discovery pod name can be fixed (xxx-0, xxx-1), and can ping from edge pod:
+Discovery pod name can be fixed (xxx-0, xxx-1), and can ping from edge pod: \
+![image](https://user-images.githubusercontent.com/5567035/127084486-a898214c-1139-4f55-8369-e644806dbcdd.png)
 
 
+------------ A quite high target 
 
-
------------- A quite high target
 1. curl serivce:port   ok
 2. ping statefulSet.service    ok
 3. cat /etc/reso     multiple trajectories, options
