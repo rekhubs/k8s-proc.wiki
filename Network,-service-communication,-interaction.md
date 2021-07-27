@@ -1,4 +1,4 @@
-# Network
+
 
 Discovery pod --> discovery deployment --> discovery service
 
