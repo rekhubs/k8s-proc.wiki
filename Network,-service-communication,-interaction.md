@@ -130,15 +130,16 @@ From <https://stackoverflow.com/questions/37288500/how-to-undo-a-kubectl-port-fo
 
 
 ----------------------- port forwarding for 443 and other under 1000 ports
+
 Forwarding 443 with kubectl requires root permission, better have a demon 
 
 iptables
 
-rinetd
+rinetd \
 https://manpages.debian.org/unstable/rinetd/rinetd.8.en.html
 http://manpages.ubuntu.com/manpages/focal/man8/rinetd.8.html
 
-Socat
+Socat \
 https://www.linux.com/news/socat-general-bidirectional-pipe-handler/
 https://www.redhat.com/sysadmin/getting-started-socat
 
@@ -146,23 +147,21 @@ Nginx and others, HAproxy, traefik, envoy, etc.
 
 
 Port forwards are generally for short term debugging, not “hours”. What you probably want is a NodePort type service which you can then connect to directly.
-answered Feb 1 '20 at 20:00
 
-coderanger
-
-From <https://stackoverflow.com/questions/60019750/getting-a-connection-timeout-issue-with-port-forwarding-in-kubernetes> 
-
-
+answered Feb 1 '20 at 20:00   coderanger  From <https://stackoverflow.com/questions/60019750/getting-a-connection-timeout-issue-with-port-forwarding-in-kubernetes> 
 
 
 ------------------------ rinetd, working with k8s
+
 https://manpages.debian.org/unstable/rinetd/rinetd.8.en.html
 
-Config:
+Config: \
 /etc/rinetd.conf
-Log:
+
+Log: \
 /var/log/rinetd.log
-Restart, refresh configs: 
+
+Restart, refresh configs:  \
 Grep rinetd and kill -9 and run 
 
 Configs and logs
