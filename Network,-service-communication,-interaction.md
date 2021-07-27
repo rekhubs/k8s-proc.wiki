@@ -169,7 +169,7 @@ Grep rinetd and kill -9 and run
 
 Configs and logs
 
-
+![image](https://user-images.githubusercontent.com/5567035/127083588-ab2362ab-7f7c-45d5-9b10-01dcfc9fe4ed.png)
 
 ----------------- use NodePort type service instead of port-forwarding
 https://kubernetes.io/docs/concepts/services-networking/service/#nodeport
