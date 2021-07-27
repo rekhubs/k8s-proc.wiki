@@ -4,6 +4,7 @@ Discovery pod --> discovery deployment --> discovery service
 
 
 After service deployed:
+![image](https://user-images.githubusercontent.com/5567035/127082986-ceb36b24-f5d3-410d-9c18-19329a868313.png)
 
 
 
@@ -15,7 +16,8 @@ After service deployed:
 
 
 
-Accessible from:
+Accessible from: 10.1.59.150:8761 \
+But not 127.0.0.1:8761
 
 
 
