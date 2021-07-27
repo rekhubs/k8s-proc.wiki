@@ -27,17 +27,17 @@ Enable DNS on microk8s!!!!!
 After redeploy services, can curl service:port from inside a pod to another: \
 ![image](https://user-images.githubusercontent.com/5567035/127084281-dbc40fd1-1088-497e-a84d-a518a9c48e04.png)
 
-If no dns config in edge deployment / pod yaml, resolv:
+If no dns config in edge deployment / pod yaml, resolv: \
+`/etc/resolv.conf` \
+![image](https://user-images.githubusercontent.com/5567035/127085065-131a4352-61e6-420d-96c9-b1afd3ad086d.png)
 
-
-
-If set dnsPolicy: "None" with extra configs:
-
-
+If set dnsPolicy: "None" with extra configs: \
+![image](https://user-images.githubusercontent.com/5567035/127085131-6516011e-bce6-4b6a-b7e4-8474856d5552.png)
 
 Setting dnsPolicy: "ClusterFirst" and with extra configs, works! 
-• Edge can curl and register with Eureka with service name and port
-• Hostname like MXXS-ST's can be parsed, so auth token can be retrieved, login working
+* Edge can curl and register with Eureka with service name and port
+* Hostname like MXXS-ST's can be parsed, so auth token can be retrieved, login working \
+![image](https://user-images.githubusercontent.com/5567035/127085191-1023c63d-68d6-4671-9722-69baaf06e03a.png)
 
 
 ```yaml
