@@ -1,35 +1,21 @@
 
-
 Discovery pod --> discovery deployment --> discovery service
 
 
-After service deployed:
+After service deployed: \
 ![image](https://user-images.githubusercontent.com/5567035/127082986-ceb36b24-f5d3-410d-9c18-19329a868313.png)
 
-
-
-
-
-
-
-
-
-
-
 Accessible from: 10.1.59.150:8761 \
-But not 127.0.0.1:8761
-
-
-
-
-
-
 But not 127.0.0.1:8761
 
 
 ============== DNS ===============
 
 Enable DNS on microk8s!!!!!
+
+![image](https://user-images.githubusercontent.com/5567035/127081876-6ce91f2f-43ce-4203-819b-451ff9078504.png)
+
+![image](https://user-images.githubusercontent.com/5567035/127082080-1e01dcb7-2192-4191-ab0d-507f22f3145d.png)
 
 
 
