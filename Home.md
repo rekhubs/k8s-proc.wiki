@@ -12,9 +12,9 @@ Some notes and records for POC: port and run existing Spring Cloud microservices
 * [Image/registry](Image,-Registry)
 * [Microservices on k8s ref](Microservices-on-k8s-ref)
 * [Microservices hands-on](Microservices-hands-on)
-* Network
+* [Network](Network)
 * [Authentication with AD](Authentication-with-AD)
-* Resource allocation
+* [Resource allocation](Resource allocation)
 * [k8s java client](k8s-java-client)
 
 ### Overview
