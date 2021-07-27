@@ -36,7 +36,8 @@ If set dnsPolicy: "None" with extra configs: \
 
 Setting dnsPolicy: "ClusterFirst" and with extra configs, works! 
 * Edge can curl and register with Eureka with service name and port
-* Hostname like MXXS-ST's can be parsed, so auth token can be retrieved, login working \
+* Hostname like MXXS-ST's can be parsed, so auth token can be retrieved, login working 
+
 ![image](https://user-images.githubusercontent.com/5567035/127085191-1023c63d-68d6-4671-9722-69baaf06e03a.png)
 
 
