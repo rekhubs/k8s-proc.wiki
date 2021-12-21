@@ -1,3 +1,4 @@
+## [Home](home)
 * [Set up runtime](Set-up-runtime)
 * [Tools record](Tools-record)
 * [Dashboard](Dashboard)
